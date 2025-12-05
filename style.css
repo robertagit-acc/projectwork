@@ -1,0 +1,130 @@
+/* VARIABILI CSS (Come descritto nel Project Work) */
+:root {
+    --colore-primario: #1a1a1a;       /* Nero elegante Italgraniti */
+    --colore-primario-scuro: #000000; /* Nero assoluto per hover */
+    --colore-sfondo: #f4f4f4;         /* Grigio chiarissimo */
+    --colore-testo: #333333;
+    --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* RESET E BASE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--colore-sfondo);
+    color: var(--colore-testo);
+    line-height: 1.6;
+}
+
+/* HEADER (Solo estetico per dare contesto) */
+header {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.brand-name {
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+    color: var(--colore-primario);
+}
+
+/* CONTENITORE PRINCIPALE */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* SEZIONE INTRODUTTIVA (.intro-report nel PW) */
+.intro-report {
+    margin-bottom: 30px;
+}
+
+.intro-report h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: 300; /* Stile elegante e sottile */
+}
+
+.intro-report p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #555;
+}
+
+/* AREA DOWNLOAD (.download-report nel PW) */
+.download-report {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* STILE DEL PULSANTE (Link <a>) */
+/* "Stile per il link di download: leggibilità, cliccabilità e feedback visivo" */
+.btn-download {
+    display: inline-flex; /* Allinea icona e testo */
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+    background-color: var(--colore-primario);
+    color: #ffffff;
+    text-decoration: none;
+    
+    padding: 12px 24px;      /* Spaziatura generosa */
+    border-radius: 4px;      /* Bordo leggermente arrotondato */
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    
+    /* Focus visibile per accessibilità navigazione tastiera */
+    outline: none; 
+}
+
+/* Stati Hover e Focus */
+.btn-download:hover {
+    background-color: var(--colore-primario-scuro);
+    transform: translateY(-1px); /* Leggero effetto sollevamento */
+}
+
+.btn-download:focus {
+    background-color: var(--colore-primario-scuro);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.3); /* Ring visibile */
+}
+
+/* Icona SVG interna */
+.btn-download svg {
+    flex-shrink: 0;
+}
+
+/* Footer */
+footer {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #888;
+    padding-bottom: 20px;
+}
+
+/* MEDIA QUERY (Responsività descritta nel PW) */
+/* "Sotto i 600px espande il link a tutta larghezza" */
+@media (max-width: 600px) {
+    .btn-download {
+        width: 100%;        /* Occupa tutto lo spazio orizzontale */
+        text-align: center; /* Testo centrato */
+        padding: 16px;      /* Area di tocco più grande per le dita */
+    }
+    
+    .intro-report h1 {
+        font-size: 1.5rem;
+    }
+}
